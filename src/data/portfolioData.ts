@@ -2,10 +2,10 @@ import { Project, SkillCategory, Education, Certificate, Experience } from "../t
 
 export const personalInfo = {
   name: "Samiha Rahman",
-  role: "Aspiring Full-Stack Developer",
-  tagline: "4th Year CSE Student & Aspiring Full-Stack Developer building responsive, user-friendly digital experiences.",
+  role: "Junior Full-Stack Developer",
+  tagline: "Junior Full-Stack Developer building responsive, user-friendly digital experiences.",
   avatar: "/assets/avatar.jpg",
-  email: "arthropoda51@gmail.com",
+  email: "samiharahman041@gmail.com",
   phone: "+8801788194586",
   whatsappUrl: "https://wa.me/8801788194586",
   githubUrl: "https://github.com/Samiha-26",

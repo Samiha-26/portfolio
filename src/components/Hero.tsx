@@ -19,7 +19,7 @@ export default function Hero() {
             {/* Pill Badge matching reference */}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-3.5 rounded-2xl sm:rounded-full text-[11px] sm:text-xs font-semibold tracking-wide shadow-sm theme-pill transition-colors duration-500 max-w-full text-center sm:text-left leading-snug">
               <span className="w-2 h-2 rounded-full animate-pulse shrink-0" style={{ backgroundColor: "var(--theme-accent)" }} />
-              <span className="break-words">Aspiring Full-Stack Developer & 4th Year CSE Undergraduate Student</span>
+              <span className="break-words">Junior Full-Stack Developer</span>
             </div>
 
             {/* Headline matching reference: "Hi," + "I'm Samiha Rahman" */}

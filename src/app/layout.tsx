@@ -16,7 +16,7 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   title: "Samiha Rahman | Full-Stack Web Developer Portfolio",
-  description: "Computer Science & Engineering student at Metropolitan University, Sylhet. Aspiring Full-Stack Developer specializing in React, Next.js, TypeScript, and modern web applications.",
+  description: "Computer Science & Engineering student at Metropolitan University, Sylhet. Junior Full-Stack Developer specializing in React, Next.js, TypeScript, and modern web applications.",
   keywords: ["Samiha Rahman", "Full-Stack Developer", "Next.js", "React", "TypeScript", "Tailwind CSS", "Portfolio", "Bangladesh"],
   authors: [{ name: "Samiha Rahman", url: "https://github.com/Samiha-26" }],
   openGraph: {

@@ -31,7 +31,7 @@ export default function Footer() {
                 {personalInfo.name}
               </p>
               <div className="flex items-center justify-center sm:justify-start gap-2 text-xs text-slate-400">
-                <span>Aspiring Full-Stack Developer</span>
+                <span>Junior Full-Stack Developer</span>
                 <span>•</span>
                 <a
                   href={personalInfo.resumeUrl}

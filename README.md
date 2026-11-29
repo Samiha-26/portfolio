@@ -10,7 +10,7 @@ My personal portfolio website. It covers who I am, what I work with, my educatio
 
 - **Responsive Navbar**: Smooth section navigation that collapses into a sleek slide-out drawer on mobile screens, complete with an icon-only theme toggle.
 - **Dual Theme System (Dark & Light Mode)**: Designed with a modern dark theme and a radiant, high-contrast light mode with custom Neon Cyan accents and ambient glows. Remembers your theme preference across visits.
-- **Hero Section**: Features a profile portrait, custom status badge (*"Aspiring Full-Stack Developer & 4th Year CSE Undergraduate Student"*), social links (GitHub, LinkedIn, Email), and a one-click resume download button.
+- **Hero Section**: Features a profile portrait, custom status badge (*"Junior Full-Stack Developer"*), social links (GitHub, LinkedIn, Email), and a one-click resume download button.
 - **About Me**: Highlights my authentic coding journey as a 4th-year CSE student at Metropolitan University, Sylhet, discovering web development, building full-stack applications like **FoodBridge**, and balancing engineering with running **Cozy Yarn**, my handcrafted crochet small business.
 - **Categorized Skills**: Technical skills organized into four distinct domains (Frontend Development, Backend & Database, Tools & Platforms, and Programming Languages) with official brand icons and clean name labels.
 - **Featured Projects & Deep Dives**: Five showcase projects (**Oikyo (ঐক্য)**, **Fit-Log**, **Bazar Dor**, **Dev Stack**, and **FoodBridge**) displayed with:
